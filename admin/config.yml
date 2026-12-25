@@ -1,0 +1,56 @@
+# Edit panel config (Sveltia CMS, free and open source)
+# TODO deploy er age: repo line e Sir er GitHub username/repo bosate hobe.
+backend:
+  name: github
+  repo: monirul987655/monirulseo-portfolio
+  branch: main
+  auth_methods: [token]
+
+media_folder: images
+public_folder: /images
+
+collections:
+  - name: website
+    label: Website Content
+    files:
+      - name: content
+        label: Portfolio Page
+        file: content.json
+        fields:
+          - { name: hero_badge, label: "Hero badge text", widget: string }
+          - { name: hero_title_before, label: "Hero title, first part", widget: string }
+          - { name: hero_title_highlight, label: "Hero title, blue part", widget: string }
+          - { name: hero_sub, label: "Hero description", widget: text }
+          - { name: hero_note, label: "Hero small note", widget: string }
+          - { name: stat1_value, label: "Stat 1 value", widget: string }
+          - { name: stat1_label, label: "Stat 1 label", widget: string }
+          - { name: stat2_value, label: "Stat 2 value", widget: string }
+          - { name: stat2_label, label: "Stat 2 label", widget: string }
+          - { name: stat3_value, label: "Stat 3 value", widget: string }
+          - { name: stat3_label, label: "Stat 3 label", widget: string }
+          - { name: stat4_value, label: "Stat 4 value", widget: string }
+          - { name: stat4_label, label: "Stat 4 label", widget: string }
+          - { name: about_heading, label: "About heading", widget: string }
+          - { name: about_p1, label: "About paragraph 1", widget: text }
+          - { name: about_p2, label: "About paragraph 2", widget: text }
+          - { name: service1_title, label: "Service 1 title", widget: string }
+          - { name: service1_desc, label: "Service 1 description", widget: text }
+          - { name: service2_title, label: "Service 2 title", widget: string }
+          - { name: service2_desc, label: "Service 2 description", widget: text }
+          - { name: service3_title, label: "Service 3 title", widget: string }
+          - { name: service3_desc, label: "Service 3 description", widget: text }
+          - { name: service4_title, label: "Service 4 title", widget: string }
+          - { name: service4_desc, label: "Service 4 description", widget: text }
+          - { name: result1_value, label: "Result 1 headline", widget: string }
+          - { name: result1_desc, label: "Result 1 description", widget: text }
+          - { name: result2_value, label: "Result 2 headline", widget: string }
+          - { name: result2_desc, label: "Result 2 description", widget: text }
+          - { name: contact_heading, label: "Contact heading", widget: string }
+          - { name: contact_text, label: "Contact text", widget: text }
+          - name: whatsapp_number
+            label: "WhatsApp number"
+            widget: string
+            required: false
+            hint: "Country code soho, plus ba space chara. Example 8801XXXXXXXXX"
+          - { name: whatsapp_text, label: "WhatsApp ready message", widget: string }
+          - { name: linkedin_url, label: "LinkedIn link", widget: string }
